@@ -272,24 +272,6 @@ La primera versión de SugoiYomi Mobile estará disponible en **Android e iOS al
 
 ---
 
-## 💜 Apoyar el proyecto
-
-SugoiYomi es un proyecto personal desarrollado y mantenido de manera independiente.
-
-Si te gusta, te resulta útil o simplemente quieres ayudar a que continúe creciendo, una donación ayuda a cubrir tiempo de desarrollo, infraestructura, dispositivos de prueba y futuras mejoras.
-
-<div align="center">
-
-  <a href="https://ko-fi.com/mrprince404">
-    <img src="https://img.shields.io/badge/Apoyar%20en-Ko--fi-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white" alt="Apoyar en Ko-fi" />
-  </a>
-
-</div>
-
-Cada apoyo, reporte, sugerencia o persona que prueba SugoiYomi también ayuda al proyecto a seguir adelante. 💜
-
----
-
 ## Reportar un problema
 
 ¿Encontraste un error, una fuente que dejó de funcionar o tienes una idea para mejorar SugoiYomi?
