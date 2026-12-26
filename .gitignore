@@ -1,4 +1,4 @@
-# Instaladores: se suben únicamente como assets de GitHub Releases.
+# No incluir instaladores ni archivos de distribución en el repositorio.
 *.exe
 *.msi
 *.zip

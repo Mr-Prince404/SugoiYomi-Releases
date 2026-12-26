@@ -1,10 +1,8 @@
 blank_issues_enabled: false
-
 contact_links:
-  - name: "🌙 SugoiYomi Releases"
-    url: "https://github.com/Mr-Prince404/SugoiYomi-Releases/releases/latest"
-    about: "Consulta y descarga la versión pública más reciente de SugoiYomi."
-
-  - name: "💜 Apoyar SugoiYomi"
-    url: "https://ko-fi.com/mrprince404"
-    about: "Si te gusta el proyecto y quieres apoyar su desarrollo."
+  - name: "SugoiYomi · Sitio oficial"
+    url: "https://arthurmora-dev.vercel.app/#sugoiyomi"
+    about: "Consulta la presentación del proyecto y sus plataformas."
+  - name: "Disponibilidad y licencia"
+    url: "https://github.com/Mr-Prince404/SugoiYomi-Releases#disponibilidad"
+    about: "Conoce el estado de cada edición y el modelo de pago."

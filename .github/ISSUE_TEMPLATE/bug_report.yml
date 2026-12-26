@@ -1,151 +1,60 @@
-name: "🐛 Reportar un error"
-description: "¿Algo no salió como debería? Ayúdame a encontrarlo y corregirlo."
-title: "[Bug]: "
-labels:
-  - "bug"
-  - "triage"
-assignees: "Mr-Prince404"
-
+name: "Reportar un problema"
+description: "Describe un error de la aplicación o una imprecisión en la información publicada."
+title: "[Error] "
+labels: ["bug"]
+assignees: ["Mr-Prince404"]
 body:
   - type: markdown
     attributes:
       value: |
-        <div align="center">
+        Gracias por ayudarnos a mejorar SugoiYomi. Revisa los [reportes existentes](https://github.com/Mr-Prince404/SugoiYomi-Releases/issues) antes de abrir uno nuevo.
 
-        ### 🌙 SugoiYomi
-
-        **Gracias por tomarte el tiempo de reportar un problema.**
-
-        Tu reporte ayuda a mejorar la estabilidad, rendimiento y experiencia de lectura de SugoiYomi.
-
-        </div>
-
-        ---
-
-        Antes de continuar, intenta incluir toda la información posible.
-        Los reportes detallados son muchísimo más fáciles de reproducir y corregir.
-
+        **Este reporte será público.** Omite correos, rutas personales, claves de licencia y datos de pago. Oculta los datos privados que aparezcan en las capturas.
   - type: dropdown
     id: platform
     attributes:
-      label: "Plataforma"
-      description: "¿En qué plataforma ocurrió el problema?"
+      label: "¿Dónde ocurrió?"
       options:
+        - "Página oficial"
+        - "GitHub o documentación"
         - "Windows"
+        - "macOS"
         - "Android"
         - "iOS"
+        - "Otra plataforma"
     validations:
       required: true
-
   - type: input
     id: version
     attributes:
-      label: "Versión de SugoiYomi"
-      description: "Indica la versión que estabas utilizando."
-      placeholder: "Ejemplo: 1.0.2"
-    validations:
-      required: true
-
-  - type: dropdown
-    id: area
-    attributes:
-      label: "Área afectada"
-      description: "Selecciona la sección donde encontraste el problema."
-      options:
-        - "Biblioteca"
-        - "Explorar"
-        - "Fuentes / Extensiones"
-        - "Ficha de obra"
-        - "Catálogo"
-        - "Lector"
-        - "Descargas"
-        - "Historial"
-        - "Importación / Exportación"
-        - "Inicio / Rendimiento"
-        - "Interfaz"
-        - "Otro"
-    validations:
-      required: true
-
-  - type: textarea
-    id: description
-    attributes:
-      label: "¿Qué ocurrió?"
-      description: "Describe claramente el problema que encontraste."
-      placeholder: |
-        Cuéntame qué estabas haciendo y qué comportamiento observaste.
-    validations:
-      required: true
-
+      label: "Versión o enlace"
+      description: "Indica la versión de SugoiYomi y del sistema, o el enlace público de la página afectada."
   - type: textarea
     id: steps
     attributes:
-      label: "Pasos para reproducirlo"
-      description: "Indica los pasos necesarios para volver a provocar el problema."
+      label: "¿Cómo podemos reproducirlo?"
+      description: "Describe los pasos desde el inicio. Para un texto incorrecto, indica la sección y la frase."
       placeholder: |
-        1. Abrí SugoiYomi.
-        2. Entré a...
-        3. Seleccioné...
-        4. Ocurrió...
+        1. Abrí la biblioteca.
+        2. Seleccioné una categoría.
+        3. Cambié la vista.
     validations:
       required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: "Comportamiento esperado"
-      description: "¿Qué debería haber ocurrido?"
-      placeholder: "Describe el resultado que esperabas."
-    validations:
-      required: true
-
   - type: textarea
     id: actual
     attributes:
-      label: "Comportamiento actual"
-      description: "¿Qué ocurrió realmente?"
-      placeholder: "Describe el resultado que obtuviste."
+      label: "¿Qué ocurrió?"
+      description: "Incluye el mensaje de error si lo hubo y con qué frecuencia ocurre."
     validations:
       required: true
-
+  - type: textarea
+    id: expected
+    attributes:
+      label: "¿Qué esperabas que ocurriera?"
+    validations:
+      required: true
   - type: textarea
     id: media
     attributes:
-      label: "Capturas, videos o registros"
-      description: |
-        Puedes arrastrar aquí capturas, videos o archivos de registro.
-        Si tienes logs relevantes, inclúyelos también.
-      placeholder: "Arrastra aquí los archivos o pega la información relevante."
-    validations:
-      required: false
-
-  - type: textarea
-    id: additional
-    attributes:
-      label: "Información adicional"
-      description: "Cualquier otro detalle que pueda ayudar a entender el problema."
-      placeholder: |
-        ¿Ocurre siempre?
-        ¿Comenzó después de una actualización?
-        ¿Solo sucede con una fuente u obra concreta?
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: "Antes de enviar"
-      options:
-        - label: "He comprobado que no existe ya un Issue abierto describiendo este mismo problema."
-          required: true
-        - label: "He incluido la información necesaria para intentar reproducir el error."
-          required: true
-
-  - type: markdown
-    attributes:
-      value: |
-        ---
-
-        💜 **Gracias por ayudar a mejorar SugoiYomi.**
-
-        Cada reporte bien documentado hace mucho más fácil detectar, reproducir y corregir problemas.
+      label: "Capturas o detalles adicionales"
+      description: "Comparte solo el fragmento necesario para entender el problema."

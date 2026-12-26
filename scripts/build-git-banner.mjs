@@ -22,9 +22,9 @@ if (!fs.existsSync(iconPath)) {
 const icon = asDataUri(iconPath, 'image/png');
 
 const svg = `
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-  <title id="title">SugoiYomi Git Banner</title>
-  <desc id="desc">Banner temático de SugoiYomi para GitHub README.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">SugoiYomi</title>
+  <desc id="desc">Un libro abierto y una luna violeta, emblema de SugoiYomi.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#06070d"/>
@@ -50,9 +50,6 @@ const svg = `
     <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="18"/>
     </filter>
-    <filter id="iconShadow" x="-100%" y="-100%" width="300%" height="300%">
-      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#a855f7" flood-opacity="0.42"/>
-    </filter>
     <style><![CDATA[
       .starA { animation: twinkle 3.8s infinite ease-in-out; }
       .starB { animation: twinkle 4.6s infinite ease-in-out; animation-delay: -1.4s; }
@@ -61,6 +58,8 @@ const svg = `
       .float2 { animation: floatUp 10s infinite ease-in-out; animation-delay: -2s; }
       .float3 { animation: floatUp 12s infinite ease-in-out; animation-delay: -4s; }
       .pulseGlow { animation: pulse 6s infinite ease-in-out; }
+      .starA, .starB, .starC { transform-box: fill-box; transform-origin: center; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
       @keyframes twinkle {
         0%,100% { opacity: .25; transform: scale(0.9); }
         50% { opacity: 1; transform: scale(1.08); }
@@ -105,88 +104,13 @@ const svg = `
     <path class="float1" d="M1138 370 C 1246 336, 1366 334, 1470 362"/>
   </g>
 
-  <image href="${icon}" x="690" y="72" width="220" height="220" preserveAspectRatio="xMidYMid meet" filter="url(#iconShadow)"/>
+  <image xlink:href="${icon}" x="690" y="48" width="220" height="220" preserveAspectRatio="xMidYMid meet"/>
 
-  <text x="800" y="328" text-anchor="middle" fill="url(#titleGradient)" font-size="72" font-weight="760" font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="-1.5">SugoiYomi</text>
-  <text x="800" y="368" text-anchor="middle" fill="#c084fc" font-size="18" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="4">RELEASES</text>
-
-  <line x1="530" y1="392" x2="1070" y2="392" stroke="url(#lineGradient)" stroke-width="2"/>
-
-  <text x="800" y="430" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="520" font-family="Inter, Segoe UI, Arial, sans-serif">Tu rincón de lectura</text>
-  <text x="800" y="465" text-anchor="middle" fill="#a1a1aa" font-size="17" font-family="Inter, Segoe UI, Arial, sans-serif">Windows disponible · Android &amp; iOS en desarrollo</text>
-
-  <g transform="translate(46 0)">
-
-  <rect
-    x="560"
-    y="482"
-    width="112"
-    height="26"
-    rx="13"
-    fill="#0f1720"
-    stroke="#38bdf8"
-    stroke-opacity="0.34"
-  />
-
-  <text
-    x="616"
-    y="499"
-    text-anchor="middle"
-    fill="#dbeafe"
-    font-size="13"
-    font-weight="700"
-    font-family="Inter, Segoe UI, Arial, sans-serif"
-  >
-    Windows
-  </text>
-
-  <rect
-    x="694"
-    y="482"
-    width="138"
-    height="26"
-    rx="13"
-    fill="#10151a"
-    stroke="#3DDC84"
-    stroke-opacity="0.34"
-  />
-
-  <text
-    x="763"
-    y="499"
-    text-anchor="middle"
-    fill="#d1fae5"
-    font-size="13"
-    font-weight="700"
-    font-family="Inter, Segoe UI, Arial, sans-serif"
-  >
-    Android
-  </text>
-
-  <rect
-    x="856"
-    y="482"
-    width="92"
-    height="26"
-    rx="13"
-    fill="#121118"
-    stroke="#c084fc"
-    stroke-opacity="0.34"
-  />
-
-  <text
-    x="902"
-    y="499"
-    text-anchor="middle"
-    fill="#f3e8ff"
-    font-size="13"
-    font-weight="700"
-    font-family="Inter, Segoe UI, Arial, sans-serif"
-  >
-    iOS
-  </text>
-
-</g>
+  <g text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="800" y="363" fill="url(#titleGradient)" font-size="92" font-weight="760" letter-spacing="-3">SugoiYomi</text>
+    <text x="800" y="429" fill="#e9d5ff" font-size="30" font-weight="500" letter-spacing="1">Tu biblioteca personal</text>
+  </g>
+  <line x1="530" y1="467" x2="1070" y2="467" stroke="url(#lineGradient)" stroke-width="2"/>
 
   <rect x="1" y="1" width="1598" height="518" rx="33" ry="33" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" vector-effect="non-scaling-stroke"/>
 </svg>

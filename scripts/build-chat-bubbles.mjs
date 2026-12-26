@@ -22,7 +22,7 @@ const icon = asDataUri(iconPath, "image/png");
 
 const svg = `
 <svg
-  xmlns="http://www.w3.org/2000/svg"
+  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
   width="1600"
   height="620"
   viewBox="0 0 1600 620"
@@ -53,15 +53,6 @@ const svg = `
       <feGaussianBlur stdDeviation="18"/>
     </filter>
 
-    <filter id="shadow" x="-50%" y="-50%" width="220%" height="240%">
-      <feDropShadow
-        dx="0"
-        dy="14"
-        stdDeviation="14"
-        flood-color="#000000"
-        flood-opacity="0.35"
-      />
-    </filter>
 
     <style><![CDATA[
       .bubble {
@@ -93,6 +84,8 @@ const svg = `
         animation: typing 3s infinite ease-in-out;
         animation-delay: .4s;
       }
+
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 
       @keyframes bob {
         0%, 100% {
@@ -146,7 +139,7 @@ const svg = `
   />
 
   <image
-    href="${icon}"
+    xlink:href="${icon}"
     x="738"
     y="28"
     width="124"
@@ -181,7 +174,7 @@ const svg = `
   <!-- BURBUJA 1 -->
   <!-- ====================================================== -->
 
-  <g class="bubble bubble1" filter="url(#shadow)">
+  <g class="bubble bubble1">
     <path
       d="
         M132 286
@@ -240,7 +233,7 @@ const svg = `
   <!-- BURBUJA 2 -->
   <!-- ====================================================== -->
 
-  <g class="bubble bubble2" filter="url(#shadow)">
+  <g class="bubble bubble2">
     <path
       d="
         M992 270
@@ -270,7 +263,7 @@ const svg = `
       font-weight="700"
       font-family="Inter, Segoe UI, Arial, sans-serif"
     >
-      Y también como perfeccionismo
+      Después vinieron los detalles
     </text>
 
     <text
@@ -282,15 +275,15 @@ const svg = `
       font-family="Inter, Segoe UI, Arial, sans-serif"
     >
       <tspan x="1024" dy="0">
-        Había mucho de ese impulso de pulir
+        Probé distintas formas de ordenar
       </tspan>
 
       <tspan x="1024" dy="29">
-        detalles, ajustar ideas y dejar cada
+        las portadas, pasar las páginas
       </tspan>
 
       <tspan x="1024" dy="29">
-        parte como la imaginaba.
+        y volver al último capítulo.
       </tspan>
     </text>
   </g>
@@ -299,7 +292,7 @@ const svg = `
   <!-- BURBUJA 3 -->
   <!-- ====================================================== -->
 
-  <g class="bubble bubble3" filter="url(#shadow)">
+  <g class="bubble bubble3">
     <path
       d="
         M198 470
@@ -326,7 +319,7 @@ const svg = `
       font-weight="700"
       font-family="Inter, Segoe UI, Arial, sans-serif"
     >
-      De idea personal a proyecto real
+      Más allá del lector
     </text>
 
     <text
@@ -338,11 +331,11 @@ const svg = `
       font-family="Inter, Segoe UI, Arial, sans-serif"
     >
       <tspan x="228" dy="0">
-        Con el tiempo, ese capricho empezó a crecer:
+        Quería abrir la biblioteca y reconocer
       </tspan>
 
       <tspan x="228" dy="28">
-        lector, biblioteca, fuentes, descargas y mucho más.
+        mi colección en cada portada.
       </tspan>
     </text>
   </g>
@@ -351,7 +344,7 @@ const svg = `
   <!-- BURBUJA 4 -->
   <!-- ====================================================== -->
 
-  <g class="bubble bubble4" filter="url(#shadow)">
+  <g class="bubble bubble4">
     <path
       d="
         M826 480
@@ -390,11 +383,11 @@ const svg = `
       font-family="Inter, Segoe UI, Arial, sans-serif"
     >
       <tspan x="856" dy="0">
-        Construir algo bonito, funcional y muy mío;
+        Ahora quiero que tú también puedas
       </tspan>
 
       <tspan x="856" dy="28">
-        ahora en Windows y también camino a Android e iOS.
+        hacer tuya cada parte de tu biblioteca.
       </tspan>
     </text>
   </g>

@@ -139,7 +139,7 @@ const slides = entries
 
       <!-- Captura real -->
       <image
-        href="${entry.uri}"
+        xlink:href="${entry.uri}"
         x="132"
         y="168"
         width="826"
@@ -261,7 +261,7 @@ const dots = entries
 
 const svg = `
 <svg
-  xmlns="http://www.w3.org/2000/svg"
+  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
   width="1600"
   height="760"
   viewBox="0 0 1600 760"
@@ -269,11 +269,11 @@ const svg = `
   aria-labelledby="title desc"
 >
   <title id="title">
-    SugoiYomi Desktop Showcase
+    SugoiYomi Desktop 1.x · Archivo histórico
   </title>
 
   <desc id="desc">
-    Carrusel animado de capturas de SugoiYomi Desktop.
+    Capturas históricas de SugoiYomi Desktop 1.x para Windows.
   </desc>
 
   <defs>
@@ -361,6 +361,12 @@ const svg = `
             dotCycle ${duration}s infinite;
         }
 
+        .slide-1 { opacity: 1; }
+        @media (prefers-reduced-motion: reduce) {
+          .slide, .dot { animation: none; }
+          .dot-1 { fill: #c084fc; }
+        }
+
         @keyframes slideCycle {
           0%,
           13% {
@@ -427,7 +433,7 @@ const svg = `
         font-weight="760"
         font-family="Inter, Segoe UI, Arial, sans-serif"
       >
-        Capturas de escritorio
+        SugoiYomi Desktop 1.x
       </text>
 
       <text
@@ -437,7 +443,7 @@ const svg = `
         font-size="18"
         font-family="Inter, Segoe UI, Arial, sans-serif"
       >
-        Una vista animada por las pantallas principales de SugoiYomi Desktop.
+        Archivo histórico · Primera generación para Windows
       </text>
     </g>
 

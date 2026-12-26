@@ -1,317 +1,69 @@
-<div align="center">
+<p align="center">
+  <a href="https://arthurmora-dev.vercel.app/#sugoiyomi"><img src="docs/screenshots/git-banner.svg" width="100%" alt="SugoiYomi · Tu biblioteca personal"></a>
+</p>
 
-  <img src="docs/screenshots/git-banner.svg" width="100%" alt="Banner de SugoiYomi" />
+<p align="center">
+  <a href="https://arthurmora-dev.vercel.app/#sugoiyomi"><strong>Sitio oficial</strong></a> ·
+  <a href="docs/galeria/README.md">Galería</a> ·
+  <a href="CHANGELOG.md">Historial de versiones</a> ·
+  <a href="https://github.com/Mr-Prince404/SugoiYomi-Releases/issues/new/choose">Comentarios y sugerencias</a>
+</p>
 
-  <br />
+# SugoiYomi
 
-  <p>
-    <a href="https://github.com/Mr-Prince404/SugoiYomi-Releases/releases/latest"><strong>⬇️ Descargar SugoiYomi para Windows</strong></a>
-    ·
-    <a href="#desktop-20">Desktop 2.0</a>
-    ·
-    <a href="#capturas">Ver capturas</a>
-    ·
-    <a href="#-sugoiyomi-mobile">SugoiYomi Mobile</a>
-    ·
-    <a href="#apoyar-el-proyecto">Apoyar el proyecto</a>
-    ·
-    <a href="https://github.com/Mr-Prince404/SugoiYomi-Releases/issues/new/choose">Reportar un problema</a>
-  </p>
+**SugoiYomi es una biblioteca personal y un lector digital de pago creado por [Arthur Mora](https://github.com/Mr-Prince404).** Organiza tus mangas, cómics y libros, personaliza cada obra y retoma tu lectura donde la dejaste.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-38bdf8?style=for-the-badge\&logo=windows\&logoColor=white)
-![Versión](https://img.shields.io/badge/versión-2.0.0-a855f7?style=for-the-badge)
-![Desktop 2.0](https://img.shields.io/badge/Desktop%202.0-disponible-7c3aed?style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-en%20desarrollo-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-en%20desarrollo-111827?style=for-the-badge\&logo=apple\&logoColor=white)
+## Disponibilidad
 
-</div>
+| Edición | Plataformas | Estado |
+| --- | --- | --- |
+| SugoiYomi Desktop | Windows y macOS | Próximamente |
+| SugoiYomi Mobile | Android e iOS | En desarrollo |
 
----
+**SugoiYomi se ofrecerá mediante un pago único por una licencia permanente, sin suscripción obligatoria.** Los instaladores de las versiones anteriores se retiraron. Por ahora este repositorio reúne información, capturas y novedades del proyecto. No hay instaladores públicos.
 
-## 🌙 ¿Qué es SugoiYomi?
+## Tu colección
 
-**SugoiYomi** es un proyecto personal creado para ofrecer una experiencia de lectura de manga moderna, cómoda y centrada en tu biblioteca.
+![Biblioteca de SugoiYomi con una lectura en curso, categorías y una fila de portadas](docs/galeria/desktop-library.webp)
 
-Actualmente puedes disfrutar de **SugoiYomi Desktop 2.0 para Windows**, con biblioteca local y remota, fuentes instalables, lectura online y offline, descargas, historial, progreso y diferentes modos de lectura.
+Importa archivos **PDF, EPUB, CBZ, CBR y ZIP** con imágenes JPG, PNG o WebP. Elige la portada de cada obra, edita su descripción y crea tus propias categorías. Puedes recorrer tu biblioteca por portadas o volver al capítulo que dejaste a medias.
 
-Pero SugoiYomi ya no termina en el escritorio.
+| Redescubrir | Historial |
+| --- | --- |
+| [![Selección de obras de tu colección](docs/galeria/desktop-rediscover.webp)](docs/galeria/desktop-rediscover.webp) | [![Lecturas recientes y tiempo de lectura](docs/galeria/desktop-history.webp)](docs/galeria/desktop-history.webp) |
 
-**SugoiYomi Mobile se encuentra actualmente en desarrollo para Android e iOS**, con ambas plataformas avanzando en paralelo hacia su primera versión pública.
+### Extensiones
 
-La experiencia móvil está siendo construida desde una arquitectura compartida, manteniendo las características principales de SugoiYomi mientras cada plataforma recibe las adaptaciones necesarias para ofrecer una experiencia natural dentro de Android e iOS.
+SugoiYomi está construido en **Rust** y es compatible con las extensiones gratuitas de **Tachiyomi**. Son opcionales. Puedes organizar y leer tu colección local sin instalar extensiones. La licencia de pago corresponde a la aplicación.
 
-El objetivo es que **SugoiYomi Mobile debute simultáneamente en Android e iOS**, ofreciendo desde su primer lanzamiento la misma base de biblioteca, lectura, fuentes, descargas, historial y experiencia offline en ambas plataformas.
+[**Explora las pantallas de escritorio y móvil →**](docs/galeria/README.md)
 
-La idea sigue siendo la misma desde el principio:
+## SugoiYomi Mobile
 
-> **Tu biblioteca. Tus fuentes. Tu progreso. Tu forma de leer.**
+La misma biblioteca, reorganizada para la mano. En Android e iOS estamos trabajando en una navegación pensada para usar el teléfono con una sola mano, con acceso rápido a tu colección y al punto donde dejaste cada lectura.
 
-Este proyecto seguirá creciendo poco a poco, con actualizaciones enfocadas en rendimiento, estabilidad, experiencia de lectura y mejoras que realmente aporten valor. ✨
+![Vista previa de SugoiYomi Mobile en Android y iOS, en desarrollo](docs/screenshots/mobile-showcase.svg)
 
----
+*Las pantallas muestran el proyecto en desarrollo y pueden cambiar antes del lanzamiento.*
 
-## 💬 Y bueno...
+## Sobre este repositorio
 
-<div align="center">
+**¿Dónde puedo consultar el estado del proyecto?**<br>
+En la [página de SugoiYomi](https://arthurmora-dev.vercel.app/#sugoiyomi). Las publicaciones de la sección *Releases* documentan versiones históricas para Windows. Los archivos ZIP y TAR.GZ de código fuente que aparecen allí contienen los archivos de este repositorio, no la aplicación.
 
-<img src="docs/screenshots/chat-bubbles.svg" width="100%" alt="Burbujas animadas de SugoiYomi" />
+**¿Dónde puedo proponer una mejora o reportar un problema?**<br>
+[Abre un reporte o comparte tu idea](https://github.com/Mr-Prince404/SugoiYomi-Releases/issues/new/choose). Los reportes son públicos. Omite datos personales, comprobantes de pago y claves de licencia.
 
-<br />
+**¿Qué incluyen las capturas?**<br>
+Las obras que aparecen ilustran la interfaz. SugoiYomi no aloja ni distribuye esas obras. Cada fuente externa depende de sus propios responsables.
 
-<sub>Esa es un poco de la historia del comienzo</sub>
+<details>
+<summary>Cómo nació SugoiYomi</summary>
 
-</div>
+![Arthur cuenta cómo el deseo de organizar su propia colección dio origen a SugoiYomi](docs/screenshots/chat-bubbles.svg)
 
----
-
-## ✨ Lo que puedes hacer
-
-* 📚 Organizar una biblioteca local y remota en un solo lugar.
-* 🔎 Instalar fuentes y explorar obras desde diferentes catálogos.
-* 📖 Leer en modo **Página** o **Cascada**.
-* 🧭 Reanudar exactamente desde donde dejaste tu lectura.
-* 💾 Descargar capítulos en `.cbz` para disfrutarlos sin conexión.
-* 🗂️ Consultar historial, progreso y capítulos vistos.
-* 🔄 Actualizar fuentes, capítulos y portadas cuando estén disponibles.
-* 🛟 Exportar, importar o restaurar los datos de la aplicación.
+</details>
 
 ---
 
-<a id="desktop-20"></a>
-
-## ✨ SugoiYomi Desktop 2.0 — Disponible
-
-<div align="center">
-
-<img src="docs/screenshots/desktop-v2-showcase.svg" width="100%" alt="Vista previa de SugoiYomi Desktop 2.0" />
-
-<br />
-
-<sub>SugoiYomi Desktop 2.0 ya está disponible para Windows.</sub>
-
-</div>
-
-**SugoiYomi Desktop 2.0 ya está disponible.** Esta versión supone una renovación visual y funcional de la experiencia de escritorio, manteniendo la idea central del proyecto: leer, organizar y descubrir contenido de una forma cómoda y directa.
-
-La versión **2.0.0** reúne una renovación importante de la biblioteca, el lector, las fuentes, las extensiones, las actualizaciones y el historial, junto con numerosos ajustes de **estabilidad, rendimiento y consistencia**.
-
-El desarrollo continúa y SugoiYomi Desktop seguirá recibiendo correcciones, mejoras de rendimiento y nuevos refinamientos después de esta versión.
-
-<div align="center">
-
-**Disponible ahora para Windows 10 y Windows 11.**
-
-<sub>La interfaz seguirá evolucionando y algunos elementos pueden cambiar en futuras actualizaciones.</sub>
-
-</div>
-
----
-
-## Capturas (versión 1.0.N)
-
-<div align="center">
-
-<img src="docs/screenshots/desktop-showcase.svg" width="100%" alt="Carrusel animado de capturas de SugoiYomi Desktop" />
-
-<br />
-
-<sub>Pantallas principales de SugoiYomi Desktop.</sub>
-
-</div>
-
----
-
-## ⬇️ Instalación
-
-### 🖥️ Windows
-
-La versión pública actual, **SugoiYomi Desktop 2.0.0**, está disponible para **Windows 10 y Windows 11 de 64 bits**.
-
-1. Entra a la sección de [Releases](https://github.com/Mr-Prince404/SugoiYomi-Releases/releases/latest).
-
-2. Descarga el instalador recomendado:
-
-```text
-SugoiYomi_2.0.0_x64-setup.exe
-```
-
-3. Ejecuta el instalador.
-4. Abre SugoiYomi.
-5. Instala una fuente desde **Explorar** y empieza a construir tu biblioteca.
-
----
-
-## 📱 SugoiYomi Mobile
-
-<div align="center">
-
-### La biblioteca está a punto de salir del escritorio.
-
-</div>
-
-**SugoiYomi Mobile ya se encuentra oficialmente en desarrollo para Android e iOS.**
-
-Ambas plataformas están siendo desarrolladas en paralelo como parte de una misma aplicación móvil, compartiendo arquitectura, comportamiento y funcionalidades siempre que sea posible, pero respetando al mismo tiempo las características y convenciones propias de cada sistema.
-
-La versión móvil no busca ser simplemente una adaptación de la interfaz de escritorio. Está siendo desarrollada como una experiencia pensada específicamente para dispositivos móviles, conservando las ideas principales de SugoiYomi mientras se adaptan la navegación, el lector, las descargas y la gestión de biblioteca al uso táctil.
-
-Entre los pilares de SugoiYomi Mobile se encuentran:
-
-* 📚 Biblioteca optimizada para colecciones grandes.
-* 🔎 Exploración y búsqueda mediante fuentes.
-* 📖 Lector de página y lectura continua.
-* 🤏 Zoom, gestos táctiles y navegación diseñada para móvil.
-* 💾 Descargas y lectura offline.
-* 🧭 Historial y reanudación de lectura.
-* ⚡ Especial atención al rendimiento y consumo de memoria.
-* 📱 Experiencia adaptada individualmente a Android y iOS.
-
-### Vista previa móvil
-
-<div align="center">
-
-<sub>Primer vistazo visual de SugoiYomi Mobile en Android e iOS.</sub>
-
-<br />
-<br />
-
-<img
-src="docs/screenshots/mobile-showcase.svg"
-alt="Vista previa de SugoiYomi Mobile en Android e iOS"
-width="100%"
-/>
-
-<br />
-<br />
-
-<sub>Android e iOS están siendo desarrollados en paralelo como parte de una misma experiencia móvil.</sub>
-
-</div>
-
-### Android & iOS — En desarrollo
-
-**SugoiYomi Mobile está siendo desarrollado simultáneamente para Android e iOS.**
-
-La aplicación comparte una misma base tecnológica y una arquitectura común entre ambas plataformas, permitiendo que sus principales funciones evolucionen de forma conjunta.
-
-Biblioteca, lector, sistema de fuentes, descargas, historial, navegación, almacenamiento y rendimiento forman parte de un mismo proceso de desarrollo móvil, con las adaptaciones necesarias para que cada plataforma conserve una experiencia coherente con su ecosistema.
-
-La primera versión pública será publicada simultáneamente para ambas plataformas cuando SugoiYomi Mobile alcance el nivel de estabilidad, rendimiento y calidad previsto para su lanzamiento.
-
-<div align="center">
-
-### Windows ✅    Android    iOS
-
-**Próximo lanzamiento: SugoiYomi Mobile para Android & iOS**
-
-</div>
-
----
-
-## 🧩 Tecnologías del proyecto
-
-### SugoiYomi Desktop
-
-| Área                     | Tecnologías            |
-| ------------------------ | ---------------------- |
-| Aplicación de escritorio | Tauri v2               |
-| Interfaz                 | React + TypeScript     |
-| Empaquetado frontend     | Vite                   |
-| Estilos                  | Tailwind CSS           |
-| Lógica local             | Rust                   |
-| Datos y progreso         | SQLite / rusqlite      |
-| Motor de fuentes         | Core local             |
-| Comunicación interna     | GraphQL local          |
-| Runtime                  | Eclipse Temurin JRE 21 |
-| Descargas offline        | CBZ / ZIP              |
-| Instalador               | NSIS / MSI             |
-
-### SugoiYomi Mobile
-
-| Área               | Tecnologías                             |
-| ------------------ | --------------------------------------- |
-| Plataformas        | Android / iOS                           |
-| Framework          | React Native + Expo                     |
-| Lenguaje           | TypeScript                              |
-| Navegación         | Expo Router                             |
-| Persistencia       | SQLite                                  |
-| Runtime JavaScript | Hermes                                  |
-| Arquitectura       | React Native New Architecture           |
-| Lectura offline    | CBZ / ZIP                               |
-| Fuentes remotas    | Runtime y motor de fuentes de SugoiYomi |
-
----
-
-## 🗺️ El camino de SugoiYomi
-
-SugoiYomi continúa evolucionando tanto en escritorio como en móvil.
-
-### 🖥️ Windows
-
-* Mejoras continuas de rendimiento y consumo de recursos.
-* Pulido adicional del lector y navegación.
-* Más opciones de personalización.
-* Mejoras de accesibilidad.
-* Nuevas herramientas de organización.
-* Correcciones reportadas por la comunidad.
-
-### 📱 Mobile
-
-* Desarrollo simultáneo de **SugoiYomi Mobile para Android e iOS**.
-* Optimización de rendimiento, memoria y tiempos de carga.
-* Pulido del lector táctil.
-* Descargas y experiencia offline.
-* Integración y estabilización del sistema de fuentes.
-* Adaptación de interfaz y comportamiento a las particularidades de Android e iOS.
-* Validación funcional y de rendimiento en ambas plataformas.
-* Lanzamiento simultáneo de **SugoiYomi Mobile para Android e iOS**.
-
-El objetivo no es lanzar por lanzar.
-
-La primera versión de SugoiYomi Mobile estará disponible en **Android e iOS al mismo tiempo**, cuando ambas plataformas tengan la estabilidad, rendimiento y calidad que quiero para SugoiYomi.
-
----
-
-## Reportar un problema
-
-¿Encontraste un error, una fuente que dejó de funcionar o tienes una idea para mejorar SugoiYomi?
-
-Elige el tipo de reporte que quieras crear:
-
-[**Reportar un error o proponer una mejora**](https://github.com/Mr-Prince404/SugoiYomi-Releases/issues/new/choose)
-
-Los formularios te guiarán para incluir la información necesaria.
-
----
-
-## ⚠️ Aviso importante
-
-SugoiYomi no distribuye ni aloja contenido propio.
-
-Las fuentes, catálogos y servicios externos utilizados mediante la aplicación son independientes de SugoiYomi y su disponibilidad puede cambiar con el tiempo.
-
-Cada persona es responsable del uso que dé a las fuentes instaladas y al contenido al que acceda mediante ellas.
-
----
-
-## Autor
-
-Desarrollado por **Mr-Prince404**.
-
-Hecho con curiosidad, capricho, incontables pruebas, algunas madrugadas cuestionables y una obsesión por construir una experiencia de lectura bonita.
-
----
-
-<div align="center">
-
-### 🌙 SugoiYomi
-
-**Read your way. Anywhere.**
-
-<sub>Gracias por probar SugoiYomi y acompañar su crecimiento.</sub>
-
-<br />
-
-<sub>Windows · Android · iOS</sub>
-
-</div>
+<p align="center">Creado por <a href="https://arthurmora-dev.vercel.app/">Arthur Mora</a> · <a href="https://github.com/Mr-Prince404">@Mr-Prince404</a></p>

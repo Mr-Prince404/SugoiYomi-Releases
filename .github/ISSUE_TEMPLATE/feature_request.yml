@@ -1,131 +1,63 @@
-name: "✨ Proponer una mejora"
-description: "¿Tienes una idea para SugoiYomi? Cuéntame qué te gustaría ver."
-title: "[Idea]: "
-labels:
-  - "enhancement"
-assignees: "Mr-Prince404"
-
+name: "Proponer una mejora"
+description: "Cuéntanos qué te gustaría cambiar en SugoiYomi y cómo te ayudaría."
+title: "[Idea] "
+labels: ["enhancement"]
+assignees: ["Mr-Prince404"]
 body:
   - type: markdown
     attributes:
       value: |
-        <div align="center">
+        Revisa las [ideas existentes](https://github.com/Mr-Prince404/SugoiYomi-Releases/issues?q=is%3Aissue+label%3Aenhancement) para sumarte a una conversación si ya existe.
 
-        ### 🌙 SugoiYomi
-
-        **Las mejores mejoras suelen empezar con una buena idea.**
-
-        Si hay algo que podría hacer que SugoiYomi sea más cómodo, bonito,
-        rápido o agradable de usar, este es el lugar para proponerlo.
-
-        </div>
-
-        ---
-
+        **La propuesta será pública.** Evita compartir datos personales, licencias o comprobantes de pago.
   - type: dropdown
     id: platform
     attributes:
-      label: "Plataforma"
-      description: "¿A qué plataforma está dirigida principalmente tu propuesta?"
+      label: "¿A qué plataforma se dirige?"
+      multiple: true
       options:
-        - "Todas las plataformas"
         - "Windows"
+        - "macOS"
         - "Android"
         - "iOS"
+        - "Sitio web o documentación"
     validations:
       required: true
-
   - type: dropdown
     id: area
     attributes:
-      label: "Área"
-      description: "¿Qué parte de SugoiYomi mejoraría esta propuesta?"
+      label: "Área principal"
       options:
-        - "Biblioteca"
-        - "Explorar"
-        - "Fuentes / Extensiones"
-        - "Ficha de obra"
-        - "Catálogo"
+        - "Biblioteca y categorías"
+        - "Importación y formatos"
+        - "Portadas y personalización"
         - "Lector"
-        - "Descargas"
-        - "Historial"
-        - "Importación / Exportación"
-        - "Personalización"
+        - "Historial y progreso"
+        - "Fuentes y extensiones"
         - "Accesibilidad"
+        - "Privacidad"
         - "Rendimiento"
-        - "Interfaz / Experiencia de usuario"
-        - "Otro"
+        - "Información del proyecto"
+        - "Otra"
     validations:
       required: true
-
-  - type: textarea
-    id: idea
-    attributes:
-      label: "Tu propuesta"
-      description: "Describe la función o mejora que te gustaría ver."
-      placeholder: |
-        Me gustaría que SugoiYomi pudiera...
-    validations:
-      required: true
-
   - type: textarea
     id: problem
     attributes:
-      label: "¿Qué problema resolvería?"
-      description: |
-        Explica qué necesidad, limitación o inconveniente resolvería esta propuesta.
-      placeholder: |
-        Actualmente, cuando intento...
-        sería más cómodo si...
+      label: "¿Qué quieres hacer?"
+      description: "Describe una situación concreta que te gustaría resolver."
+      placeholder: "Al organizar una colección extensa, me gustaría poder…"
     validations:
       required: true
-
   - type: textarea
-    id: experience
+    id: idea
     attributes:
-      label: "¿Cómo imaginas que debería funcionar?"
-      description: |
-        Describe la experiencia ideal desde el punto de vista del usuario.
-      placeholder: |
-        Por ejemplo:
-        1. El usuario entra a...
-        2. Selecciona...
-        3. SugoiYomi muestra...
+      label: "¿Cómo te gustaría que funcionara?"
+      description: "Explica dónde encontrarías la opción y qué resultado esperarías."
     validations:
-      required: false
-
+      required: true
   - type: textarea
     id: references
     attributes:
-      label: "Referencias o ejemplos"
-      description: |
-        Puedes añadir capturas, diseños, aplicaciones de referencia o cualquier ejemplo visual.
-      placeholder: "Arrastra imágenes o pega referencias aquí."
-    validations:
-      required: false
-
-  - type: textarea
-    id: additional
-    attributes:
-      label: "Información adicional"
-      description: "Cualquier otro detalle que consideres relevante."
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: "Antes de enviar"
-      options:
-        - label: "He comprobado que no existe ya una propuesta equivalente."
-          required: true
-
-  - type: markdown
-    attributes:
-      value: |
-        ---
-
-        💜 **Gracias por compartir tu idea.**
-
-        SugoiYomi nació precisamente de querer construir una experiencia de lectura a mi gusto,
-        así que las buenas ideas siempre son bienvenidas.
+      label: "Ejemplos o referencias"
+      description: "Puedes incluir un boceto, una captura o un enlace público."
